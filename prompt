@@ -1,0 +1,13 @@
+
+I am planning to design new monthly financial forcast application.I am getting excel files as extract from thrid party system. Currently team does all below steps mannuallly . 
+1. extract excel from third party system .This file as forcast of current month and for all months after that till finacial year end .   
+   this excel has actual spends and demands for this month and for next months till end of financial year 
+2. Team campares forcast value of current month and all months till end of month with previouslly forcsted data for financial year. 
+3. From this team applies some business logic (currently this logic is blackbox for us) to identify if demand raised in this month forcast is ok to have or it's in risk or need business justification . 
+4. If its in risk or need business justification they are sending mails to team to get clarification
+5. From answers got from team they decides if demand needs to keep  deffered like that. 
+7. team does forcasting.
+
+This is currently followd process. First we need to improve this process and make it automated through defterministic appplication and generative AI, agentic AI. Currently what business logic is applied is blackbox , help me to define realistic business rules those i can implement. Aim is to help client with process improvment with less/no manual efforts.       
+
+Give me md file. if some thigs are not clear ask followup question to define better procees
